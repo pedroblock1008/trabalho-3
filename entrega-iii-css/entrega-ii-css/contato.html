@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato — Portfolio</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">MinhaMarca</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="grid-span-8">
+      <h1>Fale comigo</h1>
+      <div class="card">
+        <form id="contact-form-2" class="form">
+          <label for="name2">Nome</label>
+          <input id="name2" name="name2" type="text" required>
+
+          <label for="email2">Email</label>
+          <input id="email2" name="email2" type="email" required>
+
+          <label for="message2">Mensagem</label>
+          <textarea id="message2" name="message2" rows="6" required></textarea>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <aside class="grid-span-4">
+      <div class="card">
+        <h4>Informações</h4>
+        <p>Telefone, email e redes sociais.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>&copy; 2025 MinhaMarca</p></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

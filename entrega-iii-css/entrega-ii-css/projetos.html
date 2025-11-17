@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projetos — Portfolio</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">MinhaMarca</a>
+      <button class="hamburger" id="hamburger2" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="main-nav-2" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-submenu">
+            <button aria-haspopup="true" aria-expanded="false">Projetos ▾</button>
+            <ul class="submenu">
+              <li><a href="projetos.html">Todos</a></li>
+              <li><a href="#">Web</a></li>
+              <li><a href="#">UI/UX</a></li>
+            </ul>
+          </li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="grid-span-12">
+      <h1 class="section-title">Todos os projetos</h1>
+      <div class="cards-grid">
+        <!-- cards repetidos -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>&copy; <span id="year2">2025</span> MinhaMarca</p></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

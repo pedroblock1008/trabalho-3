@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Entrega II</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">MinhaMarca</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-submenu">
+            <button aria-haspopup="true" aria-expanded="false">Projetos ▾</button>
+            <ul class="submenu">
+              <li><a href="projetos.html">Todos</a></li>
+              <li><a href="#">Web</a></li>
+              <li><a href="#">UI/UX</a></li>
+            </ul>
+          </li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid" id="main">
+    <section class="hero card grid-span-12">
+      <div class="hero-content">
+        <h1 class="title">Olá — sou desenvolvedor(a)</h1>
+        <p class="lead">Transformo ideias em interfaces responsivas, acessíveis e bonitas.</p>
+        <div class="actions">
+          <a class="btn" href="projetos.html">Ver projetos</a>
+          <a class="btn btn-secondary" href="contato.html">Entrar em contato</a>
+        </div>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <!-- placeholder imagem -->
+        <img src="img/hero-placeholder.png" alt="Ilustração" />
+      </div>
+    </section>
+
+    <section class="grid-span-8">
+      <h2 class="section-title">Projetos recentes</h2>
+      <div class="cards-grid">
+        <article class="card project-card">
+          <img src="img/project-1.jpg" alt="Projeto 1" class="card-media">
+          <div class="card-body">
+            <h3>Projeto 1</h3>
+            <p>Descrição curta do projeto. Técnicas: HTML, CSS Grid, Flexbox.</p>
+            <div class="card-footer">
+              <span class="badge">Web</span>
+              <a class="btn btn-sm" href="#">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img src="img/project-2.jpg" alt="Projeto 2" class="card-media">
+          <div class="card-body">
+            <h3>Projeto 2</h3>
+            <p>Descrição curta do projeto. Técnicas: componente, acessibilidade.</p>
+            <div class="card-footer">
+              <span class="badge">UI/UX</span>
+              <a class="btn btn-sm" href="#">Ver</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <aside class="grid-span-4 sidebar">
+      <div class="card">
+        <h3>Sobre mim</h3>
+        <p>Breve bio — experiência, contatos e especialidades.</p>
+        <ul class="meta-list">
+          <li><strong>Email:</strong> exemplo@email.com</li>
+          <li><strong>Local:</strong> Ponta Grossa, PR</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h4>Skills</h4>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Acessibilidade</span>
+        </div>
+      </div>
+    </aside>
+
+    <section class="grid-span-12">
+      <div class="card">
+        <h2>Contato</h2>
+        <form id="contact-form" class="form">
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" required minlength="2">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Enviar</button>
+            <button class="btn btn-outline" type="reset">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2025</span> MinhaMarca — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

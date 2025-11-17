@@ -1,0 +1,29 @@
+/* Cards */
+.card{background:white;border-radius:var(--radius-1);padding:var(--space-16);box-shadow:var(--shadow-1)}
+.project-card{display:grid;grid-template-columns:120px 1fr;gap:var(--space-16);align-items:center}
+.card-media{width:120px;height:80px;object-fit:cover;border-radius:8px}
+.card-body h3{font-size:var(--fs-lg);margin-bottom:8px}
+.card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-8)}
+
+/* Botões */
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--color-primary);color:white;text-decoration:none;border:none;cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+.btn:active{transform:translateY(1px)}
+.btn:focus{outline:3px solid color-mix(in srgb, var(--color-primary) 40%, white)}
+.btn-secondary{background:var(--color-secondary)}
+.btn-outline{background:transparent;border:1px solid var(--neutral-300);color:var(--neutral-900)}
+.btn-sm{padding:6px 10px;font-size:0.9rem}
+
+/* Formulários */
+.form label{display:block;margin-bottom:6px;font-weight:600}
+.form input,.form textarea{width:100%;padding:10px;border-radius:6px;border:1px solid var(--neutral-300);margin-bottom:12px}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--color-primary)}
+.form input:invalid{box-shadow:0 0 0 3px rgba(239,68,68,0.06)}
+.form input:valid{box-shadow:0 0 0 3px rgba(16,185,129,0.06)}
+
+/* Badges / tags */
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--color-accent);color:#111;font-weight:600}
+.tag{display:inline-block;padding:6px 10px;border-radius:8px;background:var(--neutral-300);margin-right:8px}
+
+/* Toast */
+.toast{position:fixed;right:var(--space-16);bottom:var(--space-16);background:var(--neutral-900);color:white;padding:var(--space-12);border-radius:8px;box-shadow:var(--shadow-1)}

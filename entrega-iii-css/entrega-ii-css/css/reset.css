@@ -1,0 +1,4 @@
+/* reset simples */
+*{box-sizing:border-box}html,body,div,span,applet,object iframe,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0}body{font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.4;color:var(--color-neutral-900);background:var(--color-neutral-100)}img{max-width:100%;height:auto;display:block}
+
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--space-16)}

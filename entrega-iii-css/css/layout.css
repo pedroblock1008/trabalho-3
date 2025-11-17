@@ -1,0 +1,47 @@
+/* Layout principal com CSS Grid */
+.main-grid{
+  display:grid;
+  grid-template-columns: var(--grid-columns);
+  gap: var(--space-24);
+  padding: var(--space-32) 0;
+}
+
+/* Estilização do header/footer */
+.site-header{background:linear-gradient(90deg,var(--color-primary),var(--color-primary-dark));color:white}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:var(--space-12) 0}
+.brand{font-weight:700;font-size:var(--fs-lg);color:white;text-decoration:none}
+
+.site-footer{padding:var(--space-24) 0;background:var(--neutral-50);color:var(--neutral-700);margin-top:var(--space-48)}
+
+/* Cards grid para projetos */
+.cards-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-24)}
+
+/* hero layout */
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:var(--space-24)}
+.hero .title{font-size:var(--fs-xl)}
+.hero-illustration img{width:100%;border-radius:12px}
+
+/* Sidebar */
+.sidebar .card{margin-bottom:var(--space-24)}
+
+/* Responsividade — 5 breakpoints mínimos */
+@media (max-width:1400px){
+  .container{max-width:1100px}
+}
+@media (max-width:1200px){
+  .cards-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:992px){
+  .main-grid{grid-template-columns:repeat(12, 1fr)}
+  .grid-span-8{grid-column:1/ -1}
+  .grid-span-4{grid-column:1/ -1}
+  .cards-grid{grid-template-columns:1fr}
+  .hero{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .container{padding:0 var(--space-16)}
+  .brand{font-size:var(--fs-md)}
+}
+@media (max-width:576px){
+  .hero .title{font-size:var(--fs-lg)}
+}

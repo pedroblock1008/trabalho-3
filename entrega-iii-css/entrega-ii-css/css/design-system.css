@@ -1,0 +1,66 @@
+:root{
+  /* Paleta (>=8 cores) */
+  --color-primary: #2563eb; /* azul */
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-dark: #1e3a8a;
+
+  --color-secondary: #10b981; /* verde */
+  --color-secondary-dark: #065f46;
+
+  --color-accent: #f59e0b; /* amarelo / destaque */
+  --color-danger: #ef4444;
+  --color-success: #16a34a;
+
+  --neutral-50: #fafafa;
+  --neutral-300: #d1d5db;
+  --neutral-700: #374151;
+  --neutral-900: #0f172a;
+
+  /* Tipografia (>=5 tamanhos) */
+  --fs-xxl: 2.5rem; /* 40px */
+  --fs-xl: 2rem;    /* 32px */
+  --fs-lg: 1.5rem;  /* 24px */
+  --fs-md: 1rem;    /* 16px */
+  --fs-sm: 0.875rem;/* 14px */
+
+  /* Espaçamento modular */
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* Grid customizado de 12 colunas */
+  --grid-columns: repeat(12, 1fr);
+
+  /* Outros */
+  --radius-1: 8px;
+  --shadow-1: 0 6px 18px rgba(15,23,42,0.08);
+}
+
+:root[data-theme="dark"]{
+  --color-primary: #3b82f6;
+  background: var(--neutral-900);
+  color: var(--neutral-50);
+}
+
+/* tipografia base */
+h1{font-size:var(--fs-xxl);line-height:1.05}
+h2{font-size:var(--fs-xl)}
+h3{font-size:var(--fs-lg)}
+p{font-size:var(--fs-md)}
+.small{font-size:var(--fs-sm)}
+
+a{color:var(--color-primary)}
+
+/* helpers for grid spanning */
+.grid-span-12{grid-column: 1 / -1}
+.grid-span-8{grid-column: span 8}
+.grid-span-4{grid-column: span 4}
+
+/* utility */
+.flex{display:flex}
+.center{display:flex;align-items:center;justify-content:center}
+.mt-16{margin-top:var(--space-16)}
